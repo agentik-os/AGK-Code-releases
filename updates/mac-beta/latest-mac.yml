@@ -1,0 +1,14 @@
+{
+  "version": "0.1.19-beta.20261219.6",
+  "files": [
+    {
+      "url": "https://github.com/agentik-os/AGK-Code-releases/releases/download/v0.1.19-beta.20261219.6.universal.1/AGK-Code-0.1.19-beta.20261219.6-universal.zip",
+      "sha512": "3mqiAC72DvLqW1nVpODXdMtgKOPBlWzawXWXCLyZmaa0QVv4CwQ/rwtEe4pU7yqaDpq4AlE0IAfNy19/VmvMbA==",
+      "size": 389821136
+    }
+  ],
+  "path": "https://github.com/agentik-os/AGK-Code-releases/releases/download/v0.1.19-beta.20261219.6.universal.1/AGK-Code-0.1.19-beta.20261219.6-universal.zip",
+  "sha512": "3mqiAC72DvLqW1nVpODXdMtgKOPBlWzawXWXCLyZmaa0QVv4CwQ/rwtEe4pU7yqaDpq4AlE0IAfNy19/VmvMbA==",
+  "releaseDate": "2026-12-20T00:40:12.102153+00:00",
+  "releaseNotes": "Open Sessions from General and switch between personal and shared instances. Includes the new project tree, session automations and Mac update bar."
+}
