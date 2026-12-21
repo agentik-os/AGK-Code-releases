@@ -1,14 +1,14 @@
 {
-  "version": "0.1.19-beta.20261220.10",
+  "version": "0.1.19-beta.20261220.11",
   "files": [
     {
-      "url": "https://github.com/agentik-os/AGK-Code-releases/releases/download/v0.1.19-beta.20261220.10.universal.1/AGK-Code-0.1.19-beta.20261220.10-universal.zip",
-      "sha512": "LRk2hKo8euA7XAiJEfg1tFQm6D7w4q/5mipuMXvS6TcDzPjQkQrShmOt1FOk/1VO5u+PExI7uH5PCxNaY/qJYg==",
-      "size": 389843994
+      "url": "https://github.com/agentik-os/AGK-Code-releases/releases/download/v0.1.19-beta.20261220.11.universal.1/AGK-Code-0.1.19-beta.20261220.11-universal.zip",
+      "sha512": "SBJIVRscKnX9CbC3m1fmuZxT0x80Qi8Nb1d9e2ZsNfqXfThLioGKJ2PxenewZmt9HqSq671y6+KOfpS3KcU9zA==",
+      "size": 389879163
     }
   ],
-  "path": "https://github.com/agentik-os/AGK-Code-releases/releases/download/v0.1.19-beta.20261220.10.universal.1/AGK-Code-0.1.19-beta.20261220.10-universal.zip",
-  "sha512": "LRk2hKo8euA7XAiJEfg1tFQm6D7w4q/5mipuMXvS6TcDzPjQkQrShmOt1FOk/1VO5u+PExI7uH5PCxNaY/qJYg==",
-  "releaseDate": "2026-12-21T11:49:19.387128+00:00",
+  "path": "https://github.com/agentik-os/AGK-Code-releases/releases/download/v0.1.19-beta.20261220.11.universal.1/AGK-Code-0.1.19-beta.20261220.11-universal.zip",
+  "sha512": "SBJIVRscKnX9CbC3m1fmuZxT0x80Qi8Nb1d9e2ZsNfqXfThLioGKJ2PxenewZmt9HqSq671y6+KOfpS3KcU9zA==",
+  "releaseDate": "2026-12-21T13:10:48.763935+00:00",
   "releaseNotes": "Switch faster between personal and shared instances, recover Usage after a lost connection and manage your own sessions from approved devices."
 }
