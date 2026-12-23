@@ -1,14 +1,14 @@
 {
-  "version": "0.1.19-beta.20261223.1",
+  "version": "0.1.19-beta.20261223.2",
   "files": [
     {
-      "url": "https://github.com/agentik-os/AGK-Code-releases/releases/download/v0.1.19-beta.20261223.1.universal.1/AGK-Code-0.1.19-beta.20261223.1-universal.zip",
-      "sha512": "8gXhw3xoP9D0UTkcqDnZr8t+x0Mo+vayFFfXkV+pcyOTu6JfhD1R+jPjh4fBQ6qwb4U122TZYPG9bOHAE4QrTg==",
-      "size": 390456399
+      "url": "https://github.com/agentik-os/AGK-Code-releases/releases/download/v0.1.19-beta.20261223.2.universal.1/AGK-Code-0.1.19-beta.20261223.2-universal.zip",
+      "sha512": "D3TSpIlrQB9OzjkOPaYkhchWs8V729yMV62YH0/0b9rsZG2l6EyvnSnPMQtmaCLf1EBounPD1eVbLLnomyL9ww==",
+      "size": 390458251
     }
   ],
-  "path": "https://github.com/agentik-os/AGK-Code-releases/releases/download/v0.1.19-beta.20261223.1.universal.1/AGK-Code-0.1.19-beta.20261223.1-universal.zip",
-  "sha512": "8gXhw3xoP9D0UTkcqDnZr8t+x0Mo+vayFFfXkV+pcyOTu6JfhD1R+jPjh4fBQ6qwb4U122TZYPG9bOHAE4QrTg==",
-  "releaseDate": "2026-12-23T09:17:45.912218+00:00",
+  "path": "https://github.com/agentik-os/AGK-Code-releases/releases/download/v0.1.19-beta.20261223.2.universal.1/AGK-Code-0.1.19-beta.20261223.2-universal.zip",
+  "sha512": "D3TSpIlrQB9OzjkOPaYkhchWs8V729yMV62YH0/0b9rsZG2l6EyvnSnPMQtmaCLf1EBounPD1eVbLLnomyL9ww==",
+  "releaseDate": "2026-12-23T11:41:21.447680+00:00",
   "releaseNotes": "Agents can use every tool of the app again, watch and take over what they drive, and the app, its agents and its models keep themselves up to date."
 }
