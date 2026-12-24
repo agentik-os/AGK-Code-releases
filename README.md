@@ -65,7 +65,7 @@ Sign in with **Agentik OS**. If you already use AGK Code, choose the account wit
 
 ## Every feature
 
-842 features in 28 areas.
+840 features in 28 areas.
 
 Lines without a `Mac beta` tag are in version 0.1.17. `Mac beta` marks what is only in the [Mac beta 0.1.19-beta.20261223.7](https://github.com/agentik-os/AGK-Code-releases/releases/tag/v0.1.19-beta.20261223.7.universal.1). `Behind a setting` means that it is off until you turn it on.
 
@@ -213,7 +213,7 @@ Lines without a `Mac beta` tag are in version 0.1.17. `Mac beta` marks what is o
 - **Tool calls in chat**: Show all steps, hide the successful ones, hide all or use the calm view.
 - **Response streaming**: Show replies after the turn or paragraph by paragraph.
 - **Find in session**: Search all messages and plans of the open session.
-- **Plan card**: Read, copy, download or save a proposed plan and start building from it.
+- **Plan card**: Read, copy, download or save a proposed plan.
 - **Task list**: See the agent's current steps and what is left.
 - **Changed files per turn**: Each turn lists the files it changed and opens their diff.
 - **Designed pages in replies**: Agents can answer with an interactive page that has tables, tabs and charts.
@@ -344,7 +344,7 @@ Lines without a `Mac beta` tag are in version 0.1.17. `Mac beta` marks what is o
 ### Accounts, pools and usage
 
 <details>
-<summary>Accounts, pools and usage, 27 features</summary>
+<summary>Accounts, pools and usage, 26 features</summary>
 
 - **Accounts screen**: See every signed-in account with its plan, limits and state.
 - **Add an account**: Sign in by link, code or private window.
@@ -360,7 +360,6 @@ Lines without a `Mac beta` tag are in version 0.1.17. `Mac beta` marks what is o
 - **Test a pick**: See which account the rules would choose now and why.
 - **Decision log**: Read when and why the app changed account.
 - **Account history**: Look back at an account's use and limit events.
-- **Paid fallback budget**: Allow paid use up to a limit you set, or not at all. `Behind a setting`
 - **No paid extra usage**: AGK Code stops instead of continuing a Claude account on paid extra usage. `Mac beta`
 - **Held message notice**: See why a message waits and choose the next step.
 - **Main provider**: Choose which provider comes first when several can do the work.
@@ -680,7 +679,6 @@ Lines without a `Mac beta` tag are in version 0.1.17. `Mac beta` marks what is o
 - **Roles**: Use Owner, Admin, Member and Requester.
 - **Project access per member**: Give read only, contribute or maintain rights.
 - **People list**: See members, their roles and their access.
-- **View as a member**: Check what another person can see.
 - **Audit log**: Read changes to people and access.
 - **Remove a member**: End access and stop their work.
 - **Agent connections**: Give agents a personal or team account for Linear, GitHub, Fireflies, Google Chat or another service.
