@@ -1,14 +1,14 @@
 {
-  "version": "0.1.19-beta.20261227.9",
+  "version": "0.1.19-beta.20261229.19",
   "files": [
     {
-      "url": "https://github.com/agentik-os/AGK-Code-releases/releases/download/v0.1.19-beta.20261227.9.universal.1/AGK-Code-0.1.19-beta.20261227.9-universal.zip",
-      "sha512": "LylsP6z8MQtW2PJ4rYe3K8NPtdZ021MrUVLV5aXBbTz7RqVprKT/BOCuSTI/TDPEsUUAPyiecgrTxnWdEUIQ9w==",
-      "size": 392690903
+      "url": "https://github.com/agentik-os/AGK-Code-releases/releases/download/v0.1.19-beta.20261229.19.universal.1/AGK-Code-0.1.19-beta.20261229.19-universal.zip",
+      "sha512": "JKsNmm4GQGBQb8sipTGYUcgokhLF734wJot1UMv3bSjini9DczN8R5D6RffzuIUw5G6tw3dxTvSc2MxMo1r7bA==",
+      "size": 393116529
     }
   ],
-  "path": "https://github.com/agentik-os/AGK-Code-releases/releases/download/v0.1.19-beta.20261227.9.universal.1/AGK-Code-0.1.19-beta.20261227.9-universal.zip",
-  "sha512": "LylsP6z8MQtW2PJ4rYe3K8NPtdZ021MrUVLV5aXBbTz7RqVprKT/BOCuSTI/TDPEsUUAPyiecgrTxnWdEUIQ9w==",
-  "releaseDate": "2026-12-26T16:54:42.011332+00:00",
-  "releaseNotes": "Agents can use every tool of the app again, watch and take over what they drive, and the app, its agents and its models keep themselves up to date."
+  "path": "https://github.com/agentik-os/AGK-Code-releases/releases/download/v0.1.19-beta.20261229.19.universal.1/AGK-Code-0.1.19-beta.20261229.19-universal.zip",
+  "sha512": "JKsNmm4GQGBQb8sipTGYUcgokhLF734wJot1UMv3bSjini9DczN8R5D6RffzuIUw5G6tw3dxTvSc2MxMo1r7bA==",
+  "releaseDate": "2026-12-29T10:50:50.234517+00:00",
+  "releaseNotes": "Removing a device stops the work it started in AGK Code on this Mac.\nAGK Code no longer asks which account to send on, and Stop holds everything that waits.\nWith Full access from my devices on, your phone does almost everything the Mac app does."
 }
