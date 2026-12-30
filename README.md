@@ -53,7 +53,7 @@ Open **AGK Code** from the Start menu.
 
 ### Mac beta
 
-The [Mac beta 0.1.19-beta.20261223.7](https://github.com/agentik-os/AGK-Code-releases/releases/tag/v0.1.19-beta.20261223.7.universal.1) runs on Apple silicon and Intel Macs. It is a preview. Its [disk image](https://github.com/agentik-os/AGK-Code-releases/releases/tag/v0.1.19-beta.20261223.7.dmg.1) is a separate download. Read the release notes before you install it.
+The newest Mac beta runs on Apple silicon and Intel Macs, contains security repairs and keeps itself up to date. [Download it from agentik-os.com](https://agentik-os.com/download). It is a preview: read its [release notes](https://github.com/agentik-os/AGK-Code-releases/releases) before you install it.
 
 ## Start a session
 
@@ -67,7 +67,7 @@ Sign in with **Agentik OS**. If you already use AGK Code, choose the account wit
 
 840 features in 28 areas.
 
-Lines without a `Mac beta` tag are in version 0.1.17. `Mac beta` marks what is only in the [Mac beta 0.1.19-beta.20261223.7](https://github.com/agentik-os/AGK-Code-releases/releases/tag/v0.1.19-beta.20261223.7.universal.1). `Behind a setting` means that it is off until you turn it on.
+Lines without a `Mac beta` tag are in version 0.1.17. `Mac beta` marks what is only in the [Mac beta](https://agentik-os.com/download). `Behind a setting` means that it is off until you turn it on.
 
 ### Sessions and sidebar
 
