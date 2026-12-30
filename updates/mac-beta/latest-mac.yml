@@ -1,14 +1,14 @@
 {
-  "version": "0.1.19-beta.20261229.19",
+  "version": "0.1.19-beta.20261230.20",
   "files": [
     {
-      "url": "https://github.com/agentik-os/AGK-Code-releases/releases/download/v0.1.19-beta.20261229.19.universal.1/AGK-Code-0.1.19-beta.20261229.19-universal.zip",
-      "sha512": "JKsNmm4GQGBQb8sipTGYUcgokhLF734wJot1UMv3bSjini9DczN8R5D6RffzuIUw5G6tw3dxTvSc2MxMo1r7bA==",
-      "size": 393116529
+      "url": "https://github.com/agentik-os/AGK-Code-releases/releases/download/v0.1.19-beta.20261230.20.universal.1/AGK-Code-0.1.19-beta.20261230.20-universal.zip",
+      "sha512": "UKsycPEyihzAy//PKIh060HcBqDs6rKHbIql7l3QZqxNXbWRt1YU5lrUgd1y2W/rfuG4E7ZvYR2uMljmAlf7hg==",
+      "size": 387564213
     }
   ],
-  "path": "https://github.com/agentik-os/AGK-Code-releases/releases/download/v0.1.19-beta.20261229.19.universal.1/AGK-Code-0.1.19-beta.20261229.19-universal.zip",
-  "sha512": "JKsNmm4GQGBQb8sipTGYUcgokhLF734wJot1UMv3bSjini9DczN8R5D6RffzuIUw5G6tw3dxTvSc2MxMo1r7bA==",
-  "releaseDate": "2026-12-29T10:50:50.234517+00:00",
-  "releaseNotes": "Removing a device stops the work it started in AGK Code on this Mac.\nAGK Code no longer asks which account to send on, and Stop holds everything that waits.\nWith Full access from my devices on, your phone does almost everything the Mac app does."
+  "path": "https://github.com/agentik-os/AGK-Code-releases/releases/download/v0.1.19-beta.20261230.20.universal.1/AGK-Code-0.1.19-beta.20261230.20-universal.zip",
+  "sha512": "UKsycPEyihzAy//PKIh060HcBqDs6rKHbIql7l3QZqxNXbWRt1YU5lrUgd1y2W/rfuG4E7ZvYR2uMljmAlf7hg==",
+  "releaseDate": "2026-12-29T17:30:27.346459+00:00",
+  "releaseNotes": "All instances is one list of every session on every computer, and what needs you comes first.\nAGK Code has a new look, the same on the Mac, in the browser and on a phone.\nThis version contains security repairs. Please update soon."
 }
